@@ -278,8 +278,7 @@ body {
   box-shadow: none;
   backface-visibility: hidden;
 
-  transition:
-    background-color 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .btn-login:hover:not(:disabled) {
