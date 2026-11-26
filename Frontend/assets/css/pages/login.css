@@ -275,16 +275,14 @@ body {
   letter-spacing: 0.3px;
 
   cursor: pointer;
+  box-shadow: none;
+  backface-visibility: hidden;
 
   transition:
-    box-shadow 0.2s ease,
-    transform 0.18s ease,
     background-color 0.2s ease;
 }
 
 .btn-login:hover:not(:disabled) {
-  transform: translateY(-2px);
-
   background:
     linear-gradient(
       180deg,
@@ -294,28 +292,29 @@ body {
     ),
     var(--btn-hover);
 
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.22) inset,
-    0 -1px 0 rgba(0, 0, 0, 0.15) inset,
-    0 3px 10px rgba(13, 148, 136, 0.28);
+  box-shadow: none;
 }
 
 .btn-login:active:not(:disabled) {
-  transform: translateY(0);
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.08) 0%,
+      transparent 55%,
+      rgba(0, 0, 0, 0.16) 100%
+    ),
+    var(--btn-hover);
 }
 
 .btn-login:focus-visible {
   outline: none;
-  box-shadow:
-    0 0 0 3px var(--focus-ring),
-    0 4px 14px rgba(13, 148, 136, 0.25);
+  box-shadow: none;
 }
 
 .error-slot {
   position: relative;
   height: 42px;
 
-  
   margin-bottom: calc(-1 * clamp(16px, 2vw, 20px) + 2px);
 }
 
@@ -413,10 +412,7 @@ body {
     ),
     #10b981 !important;
 
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.22) inset,
-    0 -1px 0 rgba(0, 0, 0, 0.18) inset,
-    0 4px 14px rgba(16, 185, 129, 0.3) !important;
+  box-shadow: none !important;
 }
 
 .signup-prompt {
