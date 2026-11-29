@@ -401,7 +401,8 @@
 
                   <path
                     fill="currentColor"
-                    d="M315.45,115.08c-7.62,0-14.79,1.73-21.15,4.73,5.88,1.16,10.28,6.03,10.28,11.86,0,6.71-5.8,12.17-12.96,12.17s-12.96-5.43-12.99-12.12c-6.41,7.54-10.28,17.07-10.28,27.47,0,24.38,21.1,44.14,47.13,44.14s47.13-19.76,47.13-44.14-21.1-44.14-47.13-44.14l-.03.03Z"
+                    d="M315.45,115.08c-7.62,0-14.79,1.73-21.15,4.73,5.88,1.16,10.28,6.03,10.28,11.86,0,6.71-5.8,12.17-12.96,12.17s-12.96-5.43-12.
+                    99-12.12c-6.41,7.54-10.28,17.07-10.28,27.47,0,24.38,21.1,44.14,47.13,44.14s47.13-19.76,47.13-44.14-21.1-44.14-47.13-44.14l-.03.03Z"
                   />
 
                   <path
@@ -491,12 +492,31 @@
           </div>
 
           <button type="submit" class="btn-login" id="btnLogin">
-            <span
-              class="btn-spinner"
-              id="btnSpinner"
-              style="display: none"
-            ></span>
-            <span id="btnText">Login</span>
+            <span class="btn-text" id="btnText">Login</span>
+            <svg
+              class="btn-status-svg"
+              viewBox="0 0 44 44"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                class="btn-ring"
+                cx="22"
+                cy="22"
+                r="14"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <path
+                class="btn-check"
+                d="M15 22.5 L20 27.5 L30 17"
+                stroke="currentColor"
+                stroke-width="2.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
           </button>
 
           <p class="signup-prompt">

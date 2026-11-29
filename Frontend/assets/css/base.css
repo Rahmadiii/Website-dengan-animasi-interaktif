@@ -2,28 +2,23 @@
   --font-main:
     "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  
-  --bg-page: #325e87;
-  --bg-container: #dce3e8;
-  --bg-panel-left: #cbd5dc;
+  --bg-page: #3d8ad1;
+  --bg-container: #81aecd;
+  --bg-panel-left: #476c86;
   --bg-panel-right: #1f2937;
 
-  
   --text-primary: #f8fafc;
   --text-label: #cbd5e1;
   --text-muted: #94a3b8;
 
-  
   --input-bg: #293646;
   --input-border: #3b4b5d;
   --input-text: #f8fafc;
 
-  
   --btn-bg: #0d9488;
   --btn-hover: #0a7e73;
   --btn-text: #ffffff;
 
-  
   --focus-ring: rgba(13, 148, 136, 0.35);
 }
 
