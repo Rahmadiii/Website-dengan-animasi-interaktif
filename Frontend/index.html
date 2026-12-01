@@ -3,71 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Landing Page</title>
-    <meta
-      name="description"
-      content="Project website dengan animasi interaktif."
+    <meta name="theme-color" content="#315782" />
+    <title>Beranda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
     />
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-      }
-      body {
-        min-height: 100svh;
-        display: grid;
-        place-items: center;
-        padding: 24px;
-        font-family: system-ui, sans-serif;
-        color: #f8fafc;
-        background: linear-gradient(145deg, #657486, #485865);
-      }
-      main {
-        width: min(100%, 560px);
-        padding: 48px 32px;
-        text-align: center;
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        border-radius: 24px;
-        background: rgba(15, 23, 42, 0.45);
-        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
-      }
-      h1 {
-        font-size: clamp(28px, 6vw, 42px);
-        margin-bottom: 12px;
-      }
-      p {
-        color: #cbd5e1;
-        line-height: 1.7;
-        margin-bottom: 28px;
-      }
-      a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 12px 24px;
-        border-radius: 999px;
-        color: white;
-        background: #0d9488;
-        font-weight: 600;
-        text-decoration: none;
-        transition:
-          transform 0.2s,
-          background 0.2s;
-      }
-      a:hover {
-        transform: translateY(-2px);
-        background: #0a7e73;
-      }
-    </style>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/pages/home.css" />
   </head>
-  <body>
-    <main>
-      <h1>Website Under Maintenance</h1>
-      <p>
-        Landing page will be available soon. For now, you can open the login
-        page. Please be patient.
-      </p>
-      <a href="pages/login.html">Login Form</a>
-    </main>
+  <body class="page-home">
+    <header class="site-header">
+      <a class="site-brand" href="index.html" aria-current="page">Beranda</a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="pages/login.html">Login</a>
+        <!-- Tambahkan tautan halaman lain di sini saat sudah tersedia. -->
+      </nav>
+    </header>
+    <main class="site-content" id="main-content"></main>
   </body>
 </html>

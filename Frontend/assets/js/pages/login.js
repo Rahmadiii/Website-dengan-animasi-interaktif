@@ -25,7 +25,9 @@
   const errorAlert = document.getElementById("errorAlert");
   const errorText = document.getElementById("errorText");
 
-  const LABEL_DEFAULT = btnText ? btnText.textContent.trim() || "Login" : "Login";
+  const LABEL_DEFAULT = btnText
+    ? btnText.textContent.trim() || "Masuk"
+    : "Masuk";
 
   /* --------------------------------------------------
    * 0. Animasi ketikan mengambang per huruf di field input
@@ -199,12 +201,11 @@
       clearErrors();
 
       const emailVal = emailInput ? emailInput.value.trim() : "";
-
       const passVal = passwordInput ? passwordInput.value : "";
 
       // Validasi email kosong
       if (!emailVal) {
-        showError("Please enter your Email", emailInput);
+        showError("Masukkan email.", emailInput);
         return;
       }
 
@@ -212,19 +213,22 @@
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
       if (!emailRegex.test(emailVal)) {
-        showError("Invalid Email format", emailInput);
+        showError("Format email tidak valid.", emailInput);
         return;
       }
 
       // Validasi password kosong
       if (!passVal) {
-        showError("please enter your password", passwordInput);
+        showError("Masukkan kata sandi.", passwordInput);
         return;
       }
 
       // Validasi panjang password
       if (passVal.length < 6) {
-        showError("Password must be at least 6 characters long", passwordInput);
+        showError(
+          "Kata sandi harus terdiri dari minimal 6 karakter.",
+          passwordInput,
+        );
         return;
       }
 

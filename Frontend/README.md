@@ -11,7 +11,8 @@ frontend/
 │   ├── css/
 │   │   ├── base.css
 │   │   └── pages/
-│   │   │   └── login.css
+│   │       ├── home.css
+│   │       └── login.css
 │   ├── js/
 │   │   ├── pages/
 │   │   │   └── login.js
@@ -21,10 +22,11 @@ frontend/
 │       └── tangan.svg
 ```
 
-- `index.html`: landing page (placeholder sementara).
+- `index.html`: kerangka beranda dengan navigasi ke halaman login dan area konten untuk desain berikutnya.
 - `pages/login.html`: halaman login, termasuk SVG maskot inline agar animasi GSAP dapat mengakses elemennya.
-- `assets/css/base.css`: reset dan variabel dasar.
-- `assets/css/pages/login.css`: style login.
+- `assets/css/base.css`: reset ringan dan token warna/typografi bersama.
+- `assets/css/pages/home.css`: navigasi dan kerangka beranda dengan palet bersama.
+- `assets/css/pages/login.css`: layout responsif dan state visual login.
 - `assets/js/pages/login.js`: interaksi dan validasi login.
 - `assets/js/components/mascot.js`: animasi maskot.
 - `assets/images/`: aset gambar.

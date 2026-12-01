@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Login Page</title>
+    <title>Login</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="../assets/css/pages/login.css" />
   </head>
   <body>
-    <div class="main-container">
+    <main class="main-container">
       <div class="left-panel">
         <svg
           id="bear-mascot"
@@ -319,12 +319,39 @@
             </g>
           </g>
         </svg>
+        <a href="../index.html" class="btn-back">
+          <svg
+            class="btn-back-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          <span>Back to homepage</span>
+        </a>
+        <small class="icon-attribution">
+          <a
+            href="https://www.flaticon.com/free-icons/arrow"
+            title="arrow icons"
+            target="_blank"
+            rel="noopener noreferrer"
+          ></a>
+        </small>
       </div>
 
-      <div class="right-panel">
+      <section class="right-panel" aria-labelledby="loginTitle">
         <div class="header-text">
-          <h2>Hey, good to see you !</h2>
-          <p>Please enter your details below</p>
+          <h2 id="loginTitle">Welcome back!</h2>
+          <p>Please enter your details below.</p>
         </div>
 
         <form
@@ -351,7 +378,7 @@
                 <line x1="12" y1="8" x2="12" y2="12"></line>
                 <line x1="12" y1="16" x2="12.01" y2="16"></line>
               </svg>
-              <span id="errorText">Wrong Email or Password</span>
+              <span id="errorText">Wrong email or password.</span>
             </div>
           </div>
 
@@ -380,7 +407,7 @@
                 type="button"
                 id="togglePassword"
                 class="toggle-password"
-                aria-label="Tampilkan atau sembunyikan password"
+                aria-label="Tampilkan atau sembunyikan kata sandi"
               >
                 <svg
                   class="eye-icon"
@@ -392,21 +419,13 @@
                   aria-hidden="true"
                 >
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="10"
                     stroke-miterlimit="10"
                     d="M392.07,159.19c0,39.64-34.3,71.79-76.62,71.79s-76.65-32.15-76.65-71.79,34.33-71.77,76.65-71.77,76.62,32.13,76.62,71.77Z"
                   />
-
+                  <circle cx="315.45" cy="159.2" r="44" fill="currentColor" />
                   <path
-                    fill="currentColor"
-                    d="M315.45,115.08c-7.62,0-14.79,1.73-21.15,4.73,5.88,1.16,10.28,6.03,10.28,11.86,0,6.71-5.8,12.17-12.96,12.17s-12.96-5.43-12.
-                    99-12.12c-6.41,7.54-10.28,17.07-10.28,27.47,0,24.38,21.1,44.14,47.13,44.14s47.13-19.76,47.13-44.14-21.1-44.14-47.13-44.14l-.03.03Z"
-                  />
-
-                  <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
@@ -426,52 +445,41 @@
                   style="display: none"
                 >
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     d="M152.73,337.77c8.19,7.57,16.78,14.47,25.69,20.7,91.69,64.08,217.91,57.18,302.17-20.7"
                   />
-
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     d="M166.56,415.14c9.15-15.55,18.31-31.09,27.46-46.64"
                   />
-
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     d="M238.64,445.55c4.76-17.4,9.52-34.8,14.27-52.2"
                   />
-
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     d="M315.03,455.71c.1-18.04.2-36.07.3-54.11"
                   />
-
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
                     stroke-linejoin="round"
                     d="M391.5,446.4c-4.56-17.45-9.13-34.91-13.69-52.36"
                   />
-
                   <path
-                    fill="none"
                     stroke="currentColor"
                     stroke-width="16"
                     stroke-linecap="round"
@@ -486,9 +494,9 @@
           <div class="options-row">
             <div class="remember-row">
               <input type="checkbox" id="remember" name="remember" />
-              <label for="remember">Remember Me</label>
+              <label for="remember">Remember me</label>
             </div>
-            <a href="#" class="forgot-password">Forgot Your Password ?</a>
+            <a href="#" class="forgot-password">Forget your password?</a>
           </div>
 
           <button type="submit" class="btn-login" id="btnLogin">
@@ -518,13 +526,12 @@
               />
             </svg>
           </button>
-
           <p class="signup-prompt">
-            Don't have an account ? <a href="#">Create your account</a>
+            Don't have an account? <a href="#">Create your account</a>
           </p>
         </form>
-      </div>
-    </div>
+      </section>
+    </main>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="../assets/js/pages/login.js"></script>
     <script src="../assets/js/components/mascot.js"></script>
