@@ -6,6 +6,8 @@ body {
   align-items: center;
   padding: clamp(12px, 3vw, 32px);
   background-color: var(--bg-page);
+  --page-image: var(--login-image);
+  --page-image-overlay: var(--login-image-overlay);
 }
 
 .main-container {

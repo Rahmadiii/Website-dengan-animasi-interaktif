@@ -1,3 +1,7 @@
+body {
+  --page-image: var(--landing-image);
+  --page-image-overlay: var(--landing-image-overlay);
+}
 .page-home {
   min-height: 100vh;
   min-height: 100svh;
@@ -34,20 +38,35 @@
 }
 
 .site-nav a {
+  position: relative;
   padding: 8px 0;
-  border-bottom: 2px solid transparent;
   color: var(--text-primary);
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  transition:
-    color 0.2s ease,
-    border-color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
-.site-nav a:hover {
-  border-color: var(--btn-bg);
+.site-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 4px;
+  background: #2541cb;
+  content: "";
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
   color: var(--btn-bg);
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after {
+  transform: scaleX(1);
 }
 
 .site-brand:focus-visible,
@@ -68,7 +87,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .site-nav a {
+  .site-nav a,
+  .site-nav a::after {
     transition: none;
   }
 }

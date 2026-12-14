@@ -3,8 +3,10 @@
     "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --bg-page: #315782;
-  --page-image: url("../images/bekgron form login.jpg");
-  --page-image-overlay: rgba(49, 87, 130, 0.18);
+  --login-image: url("../images/bekgron form login.jpg");
+  --landing-image: url("../images/landing page bekgron.jpg");
+  --login-image-overlay: rgba(49, 87, 130, 0.18);
+  --landing-image-overlay: rgba(49, 87, 130, 0.18);
   --bg-container: #7fa7b2;
   --bg-panel-left: #c1d2db;
   --bg-panel-right: #16202c;
