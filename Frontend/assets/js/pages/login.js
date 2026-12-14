@@ -36,7 +36,7 @@
     if (!inputEl) return null;
 
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
     if (prefersReducedMotion) return null;
 
@@ -205,7 +205,7 @@
 
       // Validasi email kosong
       if (!emailVal) {
-        showError("Masukkan email.", emailInput);
+        showError("Email is required", emailInput);
         return;
       }
 
@@ -213,20 +213,20 @@
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
       if (!emailRegex.test(emailVal)) {
-        showError("Format email tidak valid.", emailInput);
+        showError("Invalid email format", emailInput);
         return;
       }
 
       // Validasi password kosong
       if (!passVal) {
-        showError("Masukkan kata sandi.", passwordInput);
+        showError("Password is required", passwordInput);
         return;
       }
 
       // Validasi panjang password
       if (passVal.length < 6) {
         showError(
-          "Kata sandi harus terdiri dari minimal 6 karakter.",
+          "Password must be at least 6 characters long.",
           passwordInput,
         );
         return;
